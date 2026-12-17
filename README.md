@@ -60,7 +60,7 @@ scripts/        Seeds y utilidades de datos
 
 ## 📦 Prerequisitos
 
-- **Node.js 20+**, **pnpm** y **Docker** (con Compose)
+- **Node.js 22.18+**, **pnpm** y **Docker** (con Compose)
 - **Puertos libres** para los contenedores: los de `PGPORT` y `REDIS_PORT` en `.env.local`, `27017`
   (Mongo), `9000`/`9001` (S3 y su consola) y `8081` (Mongo Express). Un Postgres, Mongo o Redis instalado en la máquina o un contenedor
   viejo en esos puertos hay que detenerlo antes: cómo, en [`db/README.md`](db/README.md#puertos-ocupados).
