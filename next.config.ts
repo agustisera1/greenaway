@@ -3,6 +3,7 @@ import type { NextConfig } from "next";
 const s3 = `${process.env.AWS_S3_ENDPOINT}/${process.env.AWS_LISTINGS_BUCKET}/**`;
 
 const nextConfig: NextConfig = {
+  agentRules: false,
   images: {
     formats: ["image/avif", "image/webp"],
     remotePatterns: [
